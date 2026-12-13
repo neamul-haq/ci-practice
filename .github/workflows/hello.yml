@@ -1,0 +1,22 @@
+name: Hello CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  hello:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Say hello
+        run: echo "Hello from CI!"
+
+      - name: Where am I?
+        run: |
+          uname -a  # কোন OS
+          whoami    # কোন user
+          pwd       # কোন ফোল্ডারে
+          ls -la    # কোড নেমেছে কি না
