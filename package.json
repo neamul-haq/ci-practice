@@ -1,0 +1,6 @@
+{
+  "name": "ci-practice",
+  "scripts": {
+    "test": "node --test"
+  }
+}
